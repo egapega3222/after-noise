@@ -1,0 +1,335 @@
+{
+  "version": 4,
+  "cases": {
+    "01": {
+      "proof": {
+        "src": "press/media/01/proof-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "В демонстрации «Дуги» видны подвес, выбор плафонов, размеры и тестовая смета.",
+        "credit": "Кадр работающего демо · тестовые данные",
+        "srcset": "press/media/01/proof-480.webp 480w, press/media/01/proof-768.webp 768w, press/media/01/proof-1200.webp 1200w"
+      },
+      "cover": {
+        "src": "press/media/01/cover-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "alt": "Три матовых шара под латунной планкой над столом в тёмном интерьере.",
+        "credit": "Авторская 3D-визуализация проекта · не документальное фото",
+        "srcset": "press/media/01/cover-480.webp 480w, press/media/01/cover-768.webp 768w, press/media/01/cover-1200.webp 1200w"
+      }
+    },
+    "02": {
+      "proof": {
+        "src": "press/media/02/proof-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Работающая форма бронирования «Полярная ночь» с ценами и состоянием тестовой брони.",
+        "credit": "Кадр работающего демо · тестовые данные",
+        "srcset": "press/media/02/proof-480.webp 480w, press/media/02/proof-768.webp 768w, press/media/02/proof-1200.webp 1200w"
+      },
+      "cover": {
+        "src": "press/media/02/cover-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "alt": "Через треугольное окно деревянного дома видно снег и хвойный лес.",
+        "credit": "Авторская 3D-визуализация проекта · не документальное фото",
+        "srcset": "press/media/02/cover-480.webp 480w, press/media/02/cover-768.webp 768w, press/media/02/cover-1200.webp 1200w"
+      }
+    },
+    "03": {
+      "proof": {
+        "src": "press/media/03/proof-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "В редакторе «Слой» виден двухцветный оттиск и параметры пробного тиража.",
+        "credit": "Кадр работающего демо · тестовые данные",
+        "srcset": "press/media/03/proof-480.webp 480w, press/media/03/proof-768.webp 768w, press/media/03/proof-1200.webp 1200w"
+      },
+      "cover": {
+        "src": "press/media/03/cover-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "alt": "Лист с красным солнцем и синим портовым краном проходит под валом условного ризографа.",
+        "credit": "Авторская 3D-визуализация проекта · не документальное фото",
+        "srcset": "press/media/03/cover-480.webp 480w, press/media/03/cover-768.webp 768w, press/media/03/cover-1200.webp 1200w"
+      }
+    },
+    "04": {
+      "proof": {
+        "src": "press/media/04/proof-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "Интерфейс «Среза» показывает тестовый букет, предложенную замену и расчёт.",
+        "credit": "Кадр работающего демо · тестовые данные",
+        "srcset": "press/media/04/proof-480.webp 480w, press/media/04/proof-768.webp 768w, press/media/04/proof-1200.webp 1200w"
+      },
+      "cover": {
+        "src": "press/media/04/cover-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "alt": "Пудровые пионы, светлые эустомы и листья образуют авторскую визуализацию букета на винном фоне.",
+        "credit": "Авторская 3D-визуализация проекта · не документальное фото",
+        "srcset": "press/media/04/cover-480.webp 480w, press/media/04/cover-768.webp 768w, press/media/04/cover-1200.webp 1200w"
+      }
+    },
+    "05": {
+      "proof": {
+        "src": "press/media/05/proof-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "alt": "В тестовом интерфейсе «Второй пары» видны зоны на обуви и проверяемый расчёт.",
+        "credit": "Кадр работающего демо · тестовые данные",
+        "srcset": "press/media/05/proof-480.webp 480w, press/media/05/proof-768.webp 768w, press/media/05/proof-1200.webp 1200w"
+      },
+      "cover": {
+        "src": "press/media/05/cover-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "alt": "Светлый ботинок из постановочной 3D-сцены на нейтральной поверхности, вид сбоку.",
+        "credit": "Авторская 3D-визуализация проекта · не документальное фото",
+        "srcset": "press/media/05/cover-480.webp 480w, press/media/05/cover-768.webp 768w, press/media/05/cover-1200.webp 1200w"
+      }
+    },
+    "06": {
+      "proof": {
+        "src": "press/media/06/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Контакт»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/06/case-cover.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": "Оригинальная художественная обложка проекта «Контакт»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "07": {
+      "proof": {
+        "src": "press/media/07/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Окно»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/07/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Окно»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "08": {
+      "proof": {
+        "src": "press/media/08/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Раскрой»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/08/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Раскрой»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "09": {
+      "proof": {
+        "src": "press/media/09/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Пауза»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/09/case-cover.webp",
+        "width": 1152,
+        "height": 648,
+        "alt": "Оригинальная художественная обложка проекта «Пауза»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "10": {
+      "proof": {
+        "src": "press/media/10/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Пигмент»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/10/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Пигмент»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "11": {
+      "proof": {
+        "src": "press/media/11/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Пересменка»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/11/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Пересменка»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "12": {
+      "proof": {
+        "src": "press/media/12/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Проявлено»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/12/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Проявлено»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "13": {
+      "proof": {
+        "src": "press/media/13/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Сторона Б»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/13/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Сторона Б»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "14": {
+      "proof": {
+        "src": "press/media/14/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Пролив»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/14/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Пролив»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "15": {
+      "proof": {
+        "src": "press/media/15/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Кладовая»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/15/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Кладовая»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "16": {
+      "proof": {
+        "src": "press/media/16/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Тайный подарок»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/16/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Тайный подарок»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "17": {
+      "proof": {
+        "src": "press/media/17/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Слышно»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/17/case-cover.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": "Оригинальная художественная обложка проекта «Слышно»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "18": {
+      "proof": {
+        "src": "press/media/18/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Фаза ноль»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/18/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Фаза ноль»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "19": {
+      "proof": {
+        "src": "press/media/19/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Развеска»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/19/case-cover.webp",
+        "width": 1200,
+        "height": 750,
+        "alt": "Оригинальная художественная обложка проекта «Развеска»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    },
+    "20": {
+      "proof": {
+        "src": "press/media/20/case-proof.webp",
+        "width": 1184,
+        "height": 666,
+        "alt": "Рабочий интерфейс проекта «Луч»",
+        "credit": "Кадр из реального демосценария · тестовые данные"
+      },
+      "cover": {
+        "src": "press/media/20/case-cover.webp",
+        "width": 1200,
+        "height": 675,
+        "alt": "Оригинальная художественная обложка проекта «Луч»",
+        "credit": "Оригинальная обложка проекта"
+      }
+    }
+  }
+}

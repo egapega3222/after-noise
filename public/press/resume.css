@@ -1,0 +1,83 @@
+/* Editorial CV */
+main .showcase{padding-bottom:22px}
+main .press-archive{margin-bottom:0;padding:0 0 24px;border-bottom:1px solid #aeb0b1}
+main .press-archive summary{width:fit-content;padding:9px 0;font-size:15px}
+.cv-block{--space:clamp(54px,7vw,114px);--track:minmax(0,39fr) minmax(0,54fr);scroll-margin-top:0}
+.cv-block h2,body>footer h2{font:800 clamp(52px,6.1vw,98px)/.98 var(--press-serif);letter-spacing:-.055em}
+.cv-block p{font-size:clamp(15px,1.18vw,18px);line-height:1.55;letter-spacing:-.009em;max-width:56ch;text-wrap:pretty}
+#experience,#education,#skills{background:none;border:0;border-radius:0;padding:var(--space) 0;margin:0 auto}
+#experience,.cv-grid{display:grid;grid-template-columns:var(--track);gap:7%;align-items:start}
+#experience .cv-head{align-self:start;position:sticky;top:44px}
+#experience .cv-head p{margin-top:24px;color:#494b4e;max-width:35ch}
+#experience .author-cv{border-bottom:1px solid #8e9092;color:#292b2f;margin-top:18px}
+#experience .author-cv:hover{text-decoration:none;border-color:currentColor}
+.workline{padding-left:6px;min-width:0}
+#experience .job{position:relative;padding:0 0 clamp(30px,3vw,48px) clamp(24px,3vw,44px);margin:0;border:0}
+#experience .job:last-child{padding-bottom:0}
+.job:not(:last-child)::before{content:'';position:absolute;left:0;top:10px;height:100%;width:1px;background:#a5a6a8}
+.job::after{content:'';position:absolute;left:-5px;top:5px;width:9px;height:9px;border-radius:50%;border:1px solid #55585b;background:var(--bg);box-shadow:0 0 0 5px var(--bg)}
+.job:first-child::after{background:#242527;border-color:#242527;box-shadow:0 0 0 5px #cacbcc}
+#experience .job small{display:flex;align-items:center;gap:12px;min-height:20px;font:13px/1.35 var(--press-type);color:#545659}
+.job:first-child small:after{content:'Сейчас';display:inline-block;background:#303235;color:white;padding:3px 8px;font:700 11px/1.35 Manrope,sans-serif;letter-spacing:.03em;border-radius:3px}
+#experience .job h3{margin:9px 0 6px;font:700 clamp(25px,2.4vw,39px)/1.14 Manrope,sans-serif;letter-spacing:-.046em}
+#experience .job strong{font-size:clamp(15px,1.2vw,18px);letter-spacing:-.02em;display:block}
+#experience .job p{margin:9px 0 0;color:#4d4f53}
+#skills{background:#242527;color:#f4f4f0;position:relative;isolation:isolate;overflow:clip;scroll-margin-top:-25px}
+#skills:before{content:'';position:absolute;inset:0;background:url(grain.png);mix-blend-mode:soft-light;opacity:.29;pointer-events:none;z-index:-1}
+#skills .cv-head{position:relative}
+.engraving{display:block;width:82%;height:auto;margin:clamp(38px,5vw,85px) 0 0 -3%;pointer-events:none;opacity:.96}
+.abilities{border-top:1px solid #747679}
+.abilities details{border-bottom:1px solid #57595c}
+.abilities summary{list-style:none;display:flex;align-items:center;cursor:pointer;gap:clamp(14px,2vw,32px);font:500 clamp(20px,2.1vw,34px)/1.22 Manrope,sans-serif;letter-spacing:-.04em;padding:23px 0;position:relative;color:#e3e3e2}
+.abilities summary::-webkit-details-marker{display:none}
+.abilities summary span{color:#abaeb2;font:13px/1.5 var(--press-type);letter-spacing:0;width:2ch}
+.abilities summary:after{content:'';display:block;margin-left:auto;flex:none;width:20px;height:20px;background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat}
+.abilities details[open] summary:after{background-size:100% 1.5px,1.5px 0}
+.abilities details[open] summary,.abilities summary:hover{color:white}
+.abilities summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.skill-copy{padding:0 6% 25px calc(16px + clamp(14px,2vw,32px));color:#d2d3d5}
+.skill-copy small{display:block;margin-top:15px;font:13px/1.7 var(--press-type);color:#b9bbbf}
+#education .diploma,.languages{display:flex;align-items:center;gap:18px}
+#education .diploma{margin-top:clamp(26px,4vw,60px);padding:clamp(25px,3.8vw,60px) 0;justify-content:space-between;border-block:1px solid #a9aaac}
+.degree span,.languages h3{font:13px/1.4 var(--press-type);letter-spacing:.07em;color:#54565a;text-transform:uppercase;margin:0}
+.degree h3{font:700 clamp(25px,3vw,53px)/1.12 Manrope,sans-serif;letter-spacing:-.05em;margin:12px 0}
+.degree p{color:#4d4f52}
+.year{font:400 italic clamp(90px,11vw,170px)/.93 var(--press-serif);letter-spacing:-.06em;color:#64676b}
+.languages{margin-top:25px;font-size:16px}
+.languages h3{margin-right:auto}.languages span+span{border-left:1px solid #aeb0b1;padding-left:18px}
+.languages b{margin-left:7px}
+body>footer{background:#d7d8d8;color:#232426;border-top:1px solid #b2b4b6;padding:clamp(50px,6vw,95px) 0 33px}
+body>footer .actions{flex-wrap:wrap}
+body>footer .end{color:#444649;border-color:#a7a9ac}
+@media(min-width:761px) and (max-width:1000px){.cv-block h2{font-size:5.7vw}}
+@media(max-width:760px){
+ #experience,.cv-grid{display:block}
+ #experience .cv-head{position:static;margin-bottom:32px}
+ .cv-block h2,body>footer h2{font-size:clamp(39px,11.3vw,66px)}
+ #experience .cv-head p{margin-top:15px}
+ #experience .author-cv{margin-top:9px}
+ #experience .job h3{font-size:24px}
+ #experience .job small{font-size:12px}
+ #skills{padding-block:36px 46px}
+ #skills .cv-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
+ .engraving{width:30%;margin:0;max-width:140px}
+ .abilities summary{padding:19px 0;gap:10px;font-size:clamp(17px,5.25vw,24px)}
+ .abilities summary span{font-size:11px}
+ .abilities summary:after{width:16px;height:16px}
+ .skill-copy{padding:0 0 23px 23px}
+ .skill-copy small{font-size:12px}
+ #education .diploma{display:grid;gap:20px}
+ .year{grid-row:1;font-size:84px;line-height:.85}
+ .languages{display:grid;gap:12px;font-size:15px}
+ .languages span{display:flex;justify-content:space-between}
+ .languages span+span{border:0;padding:0}
+ body>footer .available{font-size:13px;line-height:1.5;align-items:start;gap:14px}
+ body>footer .available i{flex:none;margin-top:6px}
+ body>footer .actions{align-items:stretch;gap:15px;flex-direction:column}
+ body>footer .actions .talk{margin-bottom:7px}
+ body>footer .actions .email{font-size:16px;width:fit-content}
+}
+@media(prefers-reduced-motion:no-preference){
+ .abilities details[open] .skill-copy{animation:skill-in .2s ease-out}
+ @keyframes skill-in{from{opacity:0;transform:translateY(-5px)}}
+}

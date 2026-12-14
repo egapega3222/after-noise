@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>После шума · Газета Егора Харитонова</title>
+<meta name="description" content="Егор Харитонов. Веб-приложения, автоматизация, CRM и аналитика. 20 самостоятельных демопроектов. Санкт-Петербург, удалённо.">
+<meta name="theme-color" content="#e8e8e6"><meta name="robots" content="noindex">
+<link rel="icon" href="mark.svg"><link rel="preload" href="700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="portfolio.css"><link rel="stylesheet" href="press/press-layout.css"><link rel="stylesheet" href="press/studio.css"><link rel="stylesheet" href="press/author.css"><link rel="stylesheet" href="press/resume.css"><script type="module" src="press/brief.js"></script><script type="module" src="press/showroom.js"></script><script defer src="app.js"></script><script defer src="projects.js"></script><script type="module" src="press/press-layout.js"></script><script type="module" src="press/cases-controller.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.8 2.9c-.35-.33-.93-.36-1.6-.11L2.4 9.69c-1.69.65-1.69 1.55-.25 1.99l4.6 1.45L17.4 6.4c.55-.37 1-.17.58.23l-8.62 7.83-.32 4.77c.45 0 .65-.21.89-.46l2.26-2.2 4.7 3.5c1.16.67 1.93.32 2.21-1.09l3.01-14.65c.12-.63.06-1.12-.31-1.43Z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></g></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top" aria-label="Егор Харитонов, в начало"><img src="mark.svg" alt="">EGOR<span>.KH</span></a>
+<nav id="nav" aria-label="Разделы сайта"><a href="#about">Обо мне</a><a href="#work">Газета</a><a href="#projects">Проекты</a><a href="#experience">Опыт</a><a href="#skills">Навыки</a><a href="#education">Образование</a><a href="#contact">Контакты</a></nav>
+<button class="header-cta" type="button" data-brief>Обсудить<span> проект</span></button><div class="place"><svg><use href="#pin"/></svg>Санкт-Петербург <time></time></div>
+<a class="press-projects-quick" href="#projects">Проекты</a>
+<button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</div></header>
+<main>
+<section id="about" aria-labelledby="author-name">
+ <div class="wrap author">
+  <div class="portrait"><div class="cord"><button class="badge" aria-label="Перевернуть визитку и показать QR-код Telegram" aria-pressed="false">
+<span class="side face"><span class="shot"><img src="egor.webp" alt="Егор Харитонов" width="1152" height="1536" fetchpriority="high"></span>
+<span class="flipicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13c-1-8 9-12 15-6l1 2M20 4v5h-5m5 2c1 8-9 12-15 6l-1-2m0 5v-5h5"/></svg></span></span>
+<span class="side reverse"><img src="tg.svg" alt="QR-код Telegram"><strong>@egapega3</strong><small>Наведите камеру на код</small></span></button></div>
+</div>
+  <div class="author-copy">
+   <div class="author-meta">Веб-разработчик <span></span> Санкт-Петербург</div>
+   <h1 id="author-name">Егор Харитонов</h1>
+   <p>Привет! Я делаю сайты, приложения и ботов. Помогаю бизнесу принимать заказы, считать стоимость и вести запись онлайн.</p>
+   <p>Загляните в мою газету «После шума». Там я пишу о технологиях, а в рекламе показываю свои проекты. Нажмите на объявление, чтобы попробовать любой из них.</p>
+   <div class="author-links">
+    <a class="read-paper" href="#work"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Читать газету</a>
+    <button class="talk" data-brief type="button">Обсудить проект</button>
+   </div>
+   <button class="author-cv" data-cv type="button">Скачать резюме<svg aria-hidden="true"><use href="#down"/></svg></button>
+  </div>
+ </div>
+</section>
+
+<section id="work" class="press-surface" aria-labelledby="publication-title">
+  <div class="press-intro">
+    <p class="press-publication-label" id="publication-title"><span class="press-spot"></span> Егор Харитонов · сайты и сервисы</p>
+    <p class="press-issue-line"><span class="press-issue-date">Петербург · Декабрь 2026</span><span class="press-swipe-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17M4 12l4-4m-4 4 4 4m12-4-4-4m4 4-4 4"/></svg>Свайп по листу</span></p>
+  </div>
+  <div id="paper-book" class="press-book">
+    <div class="press-toolbar" role="group" aria-label="Листать выпуск" hidden>
+      <div class="press-tool-start">
+        <button type="button" class="press-toc-open" id="press-toc-open" aria-haspopup="dialog"><svg aria-hidden="true"><use href="press/icons.svg#index"></use></svg><span>Оглавление</span></button>
+        <button type="button" class="press-sound" data-press-sound aria-pressed="false" aria-label="Включить звуки газеты" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 9.2h4L12 5.2v13.6l-4.5-4h-4z M15.2 9a4 4 0 0 1 0 6 M18 6.8a7 7 0 0 1 0 10.4" /></svg>
+          <span>Звук</span>
+        </button>
+      </div>
+      <output id="press-pager" aria-live="off"><span>Разворот</span><strong>01</strong><span> / 04</span></output>
+      <div class="press-controls">
+        <button type="button" id="press-back" aria-label="Назад" aria-keyshortcuts="ArrowLeft" aria-disabled="true"><svg aria-hidden="true"><use href="press/icons.svg#prev"></use></svg></button>
+        <button type="button" id="press-next" aria-label="Вперёд" aria-keyshortcuts="ArrowRight"><svg aria-hidden="true"><use href="press/icons.svg#next"></use></svg></button>
+      </div>
+      <span class="press-sr" id="press-announcement" role="status" aria-live="polite"></span>
+    </div>
+    <div class="press-binding" id="press-binding">
+      <div class="press-leaves" id="press-leaves">
+        <section class="press-page press-front" data-press-page-key="front" id="press-page-front">
+          <div class="press-page-top"><span>ПЕТЕРБУРГ</span><span>14 ДЕКАБРЯ 2026</span><span>№ 02</span></div>
+          <div class="press-masthead"><p>После шума</p><div><span>Газета о том, как сделаны сайты</span><span>Егор Харитонов</span></div></div>
+          <article class="press-mainstory">
+            <p class="press-kicker">Главная новость / Базы данных</p>
+            <h1 tabindex="-1" data-page-heading>У PostgreSQL новый календарь исправлений</h1>
+            <p class="press-deck">С февраля 2027 года у проекта шесть плановых обновлений в год. Первое назначено на 11 февраля.</p>
+            <figure class="press-photo press-photo-lead"><img src="press/media/server-room.webp" alt="Стойки серверной NOIRLab с цветными индикаторами" width="1280" height="853" fetchpriority="high"><figcaption>Серверная NOIRLab, Тусон. Иллюстрация к материалу. <a href="https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0404-CC).jpg">NOIRLab/NSF/AURA/T. Slovinský</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>
+          </article>
+        </section>
+      </div>
+      <div class="press-flip-space" id="press-flip-space" aria-hidden="true" inert></div>
+      <span class="press-top-dogear" aria-hidden="true"></span>
+      <span class="press-edge-notch" aria-hidden="true"></span>
+      <button type="button" class="press-curl" id="press-curl" aria-label="Листайте за угол: следующая полоса" title="Листайте за угол" hidden>
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="press-paper-shade" x1="0%" y1="0%" x2="95%" y2="95%"><stop offset="0" stop-color="#f4f3e7"/><stop offset=".36" stop-color="#e4e6d9"/><stop offset=".68" stop-color="#a1a696"/><stop offset="1" stop-color="#797c68"/></linearGradient></defs>
+          <path fill="#352f22" opacity=".27" d="M44 3c-6 15-21 32-42 43h46V3Z"/>
+          <path fill="url(#press-paper-shade)" d="M46 1C39 20 24 36 2 47c15-5 33-10 45-3z"/>
+          <path fill="none" stroke="#f9f8ec" stroke-opacity=".78" stroke-width="1.1" d="M45 2C38 21 24 36 3 46"/>
+          <path fill="none" stroke="#3b4637" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M28 34h10m-3-3 3 3-3 3"/>
+        </svg>
+      </button>
+    </div>
+    <div class="press-bottom" id="press-bottom" hidden>
+      <span><b>После шума</b> · Выпуск 02</span>
+      <button type="button" id="press-more">Листать дальше<svg aria-hidden="true"><use href="press/icons.svg#next"></use></svg></button>
+    </div>
+  </div>
+  <noscript><p class="press-noscript">Для перелистывания и открытия материалов нужен JavaScript. Резюме и контакты находятся ниже.</p></noscript>
+</section>
+<section class="wrap showcase" id="projects" aria-labelledby="project-heading">
+ <div class="show-top"><h2 id="project-heading">Проекты <sup>20</sup></h2><button class="talk" type="button" data-brief>Обсудить проект</button></div>
+ <div class="project-filters" role="group" aria-label="Тип проекта"></div>
+ <div class="project-grid"></div>
+</section>
+<div class="wrap press-archive"><details class="edition-archive" id="early-archive">
+  <summary>Архив ранних демо <span>10 проектов</span></summary>
+  <div class="edition-archivebody">
+  <div class="filters" aria-label="Фильтр ранних проектов">
+    <button aria-pressed="true" data-filter="all">Все 10</button><button aria-pressed="false" data-filter="ios">iOS</button><button aria-pressed="false" data-filter="data">Данные</button><button aria-pressed="false" data-filter="apps">Сервисы</button>
+  </div>
+  <p class="introproject">Ранние интерактивы на тестовых данных.</p>
+  <div id="gallery"></div></div>
+</details>
+</div>
+<section id="experience" class="wrap cv-block" aria-labelledby="job-title">
+ <div class="cv-head">
+   <h2 id="job-title">Опыт работы</h2>
+   <p>Работал в поддержке и аналитике. Сейчас внедряю медицинскую информационную систему в Петербурге.</p>
+   <button type="button" class="author-cv" data-cv>Скачать резюме<svg aria-hidden="true"><use href="#down"/></svg></button>
+ </div>
+ <div class="workline"><div class="job"><small>С мая 2026</small><h3>ГКУ «Инфогород»</h3><strong>Специалист по внедрению и сопровождению CRM</strong><p>Внедряю ЕМИАС в Санкт-Петербурге. Описываю требования к данным и интеграциям, ставлю задачи разработчикам и обучаю пользователей.</p></div>
+<div class="job"><small>Январь — апрель 2026</small><h3>Почта России</h3><strong>Категорийный менеджер</strong><p>Анализировал продажи, выявлял товары с низким спросом и участвовал в обновлении ассортимента. Готовил отчёты и дашборды в Power BI.</p></div>
+<div class="job"><small>Август — октябрь 2025</small><h3>СИБИНТЕК</h3><strong>Специалист поддержки SAP</strong><p>Разбирал ошибки пользователей, направлял инциденты профильным командам и следил за сроками решения.</p></div>
+<div class="job"><small>Январь — август 2025</small><h3>iGaming · NDA</h3><strong>Специалист технической поддержки</strong><p>Проверял спорные платежи, уточнял статусы у провайдеров и вёл обращения в Jira.</p></div></div>
+</section>
+<section id="skills" class="cv-block" aria-labelledby="skill-title"><div class="wrap cv-grid">
+ <div class="cv-head"><h2 id="skill-title">Навыки</h2>
+  <img class="engraving" src="press/etching.svg" alt="" loading="lazy" width="420" height="286">
+ </div>
+ <div class="abilities"><details name="skill" open><summary><span aria-hidden="true">01</span>Веб-разработка</summary><div class="skill-copy"><p>Собираю сайты, личные кабинеты и ботов. Связываю интерфейс с сервером и внешними сервисами.</p><small>JavaScript · TypeScript · Python · Node.js · FastAPI · REST API · JSON</small></div></details>
+<details name="skill"><summary><span aria-hidden="true">02</span>Данные и аналитика</summary><div class="skill-copy"><p>Собираю данные из разных источников, пишу SQL-запросы и делаю отчёты по продажам и спросу.</p><small>SQL · PostgreSQL · SQLite · Power BI · Power Query · Excel · QlikView</small></div></details>
+<details name="skill"><summary><span aria-hidden="true">03</span>Внедрение CRM</summary><div class="skill-copy"><p>Выясняю, как устроена работа команды. Описываю требования к интеграциям, ставлю задачи разработчикам и обучаю пользователей.</p><small>Jira · Confluence · SAP · 1С</small></div></details>
+<details name="skill"><summary><span aria-hidden="true">04</span>Тестирование</summary><div class="skill-copy"><p>Проверяю путь пользователя в разных браузерах. Смотрю, что произойдёт при ошибке, повторном нажатии или возврате на предыдущий шаг.</p><small>Chromium · WebKit · Git</small></div></details>
+<details name="skill"><summary><span aria-hidden="true">05</span>Прототипирование</summary><div class="skill-copy"><p>Проверяю идеи с помощью ИИ-инструментов и отдельно тестирую результат. Пробую собирать интерфейсы на SwiftUI и писать расчёты на Rust.</p><small>SwiftUI · Rust · ИИ-инструменты</small></div></details>
+</div>
+</div></section>
+<section id="education" class="wrap cv-block" aria-labelledby="ed-title">
+ <h2 id="ed-title">Образование</h2>
+ <div class="diploma">
+  <div class="degree"><span>Бакалавриат</span>
+   <h3>Прикладная информатика</h3>
+   <p>ГУМРФ имени адмирала С. О. Макарова</p>
+  </div><span class="year">2025</span>
+ </div>
+ <div class="languages"><h3>Языки</h3><span>Русский <b>родной</b></span><span>Английский <b>B1</b></span></div>
+</section>
+</main>
+<footer id="contact"><div class="wrap"><div class="available"><i></i>Беру проекты и рассматриваю удалённую работу в команде</div><h2>Давайте поработаем.</h2>
+<div class="actions"><button class="talk" type="button" data-brief>Обсудить проект</button><a class="email" href="https://t.me/egapega3" target="_blank" rel="noopener">@egapega3</a><a href="mailto:egorpegor337@mail.ru" class="email">egorpegor337@mail.ru</a></div>
+<a class="save" download href="egor.vcf">Сохранить контакт</a><div class="end"><a href="#top">В начало</a><button data-cv>Скачать резюме</button></div></div></footer>
+<dialog aria-labelledby="modal-title"><button class="close" aria-label="Закрыть">×</button><h3 id="modal-title">Скачать резюме</h3><p>Выберите направление. В каждом PDF одна страница.</p>
+<a href="egor-kharitonov.pdf" download="Егор_Харитонов_Разработка_CRM.pdf">Веб-разработка, CRM и аналитика <svg><use href="#down"/></svg></a>
+<a href="catalog.pdf" download="Егор_Харитонов_Каталог.pdf">Работа с каталогом <svg><use href="#down"/></svg></a>
+</dialog>
+<dialog id="case" aria-labelledby="caseTitle">
+<div class="casebar"><button id="fx" aria-pressed="false">Звук выключен</button><button id="restart">Сбросить</button><button id="dismiss" aria-label="Закрыть проект">×</button></div>
+<div class="casebody"><div id="caseHero"></div><div id="play"></div><div id="detail"></div></div>
+</dialog>
+<dialog id="press-toc" class="press-dialog press-index" aria-labelledby="press-index-title">
+  <div class="press-dialogbar"><span>После шума / 02</span><button type="button" data-press-close aria-label="Закрыть оглавление"><svg aria-hidden="true"><use href="press/icons.svg#close"></use></svg></button></div>
+  <div class="press-index-inner"><h2 id="press-index-title" tabindex="-1">Оглавление</h2><ol id="press-index-list"></ol></div>
+</dialog>
+<dialog id="press-case" class="press-dialog press-case" aria-labelledby="press-case-title">
+  <div class="press-dialogbar"><span>После шума / Материал</span><button type="button" data-case-close aria-label="Закрыть материал"><svg aria-hidden="true"><use href="press/icons.svg#close"></use></svg></button></div>
+  <div id="press-case-body"></div>
+</dialog>
+<dialog id="brief" aria-labelledby="brief-title">
+ <form id="request-form">
+  <div class="brief-head"><span>EGOR.KH&nbsp; / &nbsp;Заявка</span><span id="brief-count">01 / 02</span>
+   <button type="button" class="brief-close" aria-label="Закрыть форму"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true" stroke="currentColor" stroke-width="1.6"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  </div>
+  <div class="brief-body">
+   <h2 id="brief-title" tabindex="-1">Что будем делать?</h2>
+   <div id="reference" hidden><img alt="" width="68" height="48"><div><small>Пример из портфолио</small><strong></strong></div><button type="button" aria-label="Убрать пример">Убрать</button></div>
+   <div id="brief-first">
+    <fieldset><legend>Что вам нужно?</legend><div class="brief-choices" id="kinds"></div></fieldset>
+    <label class="brief-field" for="goal">Какую задачу хотите решить?</label>
+    <textarea id="goal" name="goal" required maxlength="320" rows="3" placeholder="Например, у меня барбершоп. Хочу, чтобы гости выбирали мастера и время без переписки."></textarea>
+    <div class="brief-counter"><span>Пары предложений хватит</span><span id="length">0 / 320</span></div>
+    <button type="submit" class="solid">Дальше <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+   </div>
+   <div id="brief-second" hidden>
+    <fieldset><legend>На какой бюджет ориентируетесь?</legend><div class="brief-choices" id="budgets"></div></fieldset>
+    <fieldset><legend>Когда нужен запуск?</legend><div class="brief-choices" id="timing"></div></fieldset>
+    <details id="message-preview"><summary>Посмотреть сообщение</summary><div id="message-text"></div><button type="button" id="copy-brief">Скопировать текст</button></details>
+    <div class="brief-foot"><button type="button" id="go-back">Назад</button><a class="solid" id="to-tg" target="_blank" rel="noopener noreferrer"><svg width="19" height="19" aria-hidden="true"><use href="#tg"/></svg>Перейти в Telegram</a></div>
+    <p class="brief-note">Откроется чат с Егором. Проверьте текст и нажмите «Отправить» в Telegram.</p>
+   </div>
+  </div>
+ </form>
+</dialog>
+
+</body></html>
